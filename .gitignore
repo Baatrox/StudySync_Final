@@ -1,0 +1,15 @@
+# Flutter
+studysync_app/.dart_tool/
+studysync_app/.flutter-plugins
+studysync_app/.flutter-plugins-dependencies
+studysync_app/build/
+studysync_app/.packages
+
+# Node.js
+StudySync_BackEnd/node_modules/
+StudySync_BackEnd/.env
+StudySync_BackEnd/dist/
+
+# General
+.DS_Store
+*.log
